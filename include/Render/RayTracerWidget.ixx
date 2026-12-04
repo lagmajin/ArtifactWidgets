@@ -8,7 +8,7 @@ module;
 
 export module ArtifactWidgets.Render.RayTracerWidget;
 
-import Render;
+import Render.SoftwareRayTracer;
 
 export namespace ArtifactWidgets {
 

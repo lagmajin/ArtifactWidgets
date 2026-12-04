@@ -16,7 +16,7 @@ module;
 
 module ArtifactWidgets.Render.RayTracerWidget;
 
-import Render;
+import Render.ImageBuffer;
 
 W_OBJECT_IMPL(ArtifactWidgets::RayTracerWidget)
 

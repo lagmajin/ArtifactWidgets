@@ -63,7 +63,7 @@ module;
 module Widgets.Render.Queue;
 
 import Core.ArtifactMath;
-import Render;
+import Render.JobModel;
 import AppProgress;
 import Widgets.Utils.CSS;
 

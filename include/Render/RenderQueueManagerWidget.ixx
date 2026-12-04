@@ -17,7 +17,6 @@ module ;
 
 export module Widgets.Render.Queue;
 
-import Render;
 
 export namespace ArtifactWidgets {
 
