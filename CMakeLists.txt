@@ -161,7 +161,7 @@ if(ARTIFACT_FRONTEND_MSVC)
     target_compile_options(ArtifactWidgets PRIVATE /Zc:__cplusplus /permissive- /WX- /wd5050 /EHsc)
     if(ARTIFACT_COMPILER_MSVC_CL)
         target_compile_options(ArtifactWidgets PRIVATE
-            "/FI${CMAKE_CURRENT_SOURCE_DIR}/../ArtifactCore/include/Compat/QtListForward.h")
+            "/FI${CMAKE_SOURCE_DIR}/ArtifactCore/include/Compat/QtListForward.h")
     endif()
 endif()
 
