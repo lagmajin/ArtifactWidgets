@@ -152,13 +152,13 @@ endif()
 
 # MSVC specific C++23 modules settings
 if(ARTIFACT_FRONTEND_MSVC)
-    target_compile_options(ArtifactWidgets PRIVATE /WX-)
+    target_compile_options(ArtifactWidgets PRIVATE /WX- /wd5050 /permissive- /EHsc)
     # Enable C++23 standard (latest)
     target_compile_options(ArtifactWidgets PRIVATE $<$<BOOL:${ARTIFACT_COMPILER_MSVC_CL}>:/std:c++latest>)
     # Enable modules support
     target_compile_options(ArtifactWidgets PRIVATE $<$<BOOL:${ARTIFACT_COMPILER_MSVC_CL}>:/experimental:module>)
     # Enable full C++23 library support
-    target_compile_options(ArtifactWidgets PRIVATE /Zc:__cplusplus /permissive-)
+    target_compile_options(ArtifactWidgets PRIVATE /Zc:__cplusplus /permissive- /WX- /wd5050 /EHsc)
     if(ARTIFACT_COMPILER_MSVC_CL)
         target_compile_options(ArtifactWidgets PRIVATE
             "/FI${CMAKE_CURRENT_SOURCE_DIR}/../ArtifactCore/include/Compat/QtListForward.h")
